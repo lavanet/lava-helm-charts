@@ -15,7 +15,7 @@ WORKDIR /app
 RUN mkdir -p /app/bin
 
 # download lava binaries
-RUN curl -L "https://github.com/lavanet/lava/releases/download/${TAG}/lavavisor-${TAG}-linux-amd64" > /app/bin/lavavisor && \
+RUN curl -fL "https://github.com/lavanet/lava/releases/download/${TAG}/lavavisor-${TAG}-linux-amd64" > /app/bin/lavavisor && \
     chmod +x /app/bin/lavavisor
 
 ###############################################################################

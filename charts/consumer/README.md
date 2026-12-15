@@ -10,8 +10,9 @@ Running a lava consumer on Kubernetes is a 2 step process.
 #### Helm Command
 
 ```bash
+git clone https://github.com/lavanet/lava-helm-charts.git
 helm install myconsumer \
-    oci://us-central1-docker.pkg.dev/lavanet-public/charts/lava-consumer \
+    ./lava-helm-charts/charts/consumer \
     --values myvalues.yaml
 ```
 

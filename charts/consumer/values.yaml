@@ -173,7 +173,7 @@ env: []
 
 # image to deploy
 image:
-  repository: us-central1-docker.pkg.dev/lavanet-public/images/lava-consumer
+  repository: ghcr.io/lavanet/lava-helm-charts/lava-consumer
   pullPolicy: Always
   tag: latest
 
