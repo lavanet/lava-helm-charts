@@ -156,8 +156,7 @@ env:
 
 # image to deploy
 image:
-  # v0.21.1.2 is published only in this registry
-  repository: us-central1-docker.pkg.dev/lavanet-public/images/lava-rpc
+  repository: ghcr.io/lavanet/lava-helm-charts/lava-rpc
   pullPolicy: Always
   tag: v0.21.1.2
 
