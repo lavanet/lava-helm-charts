@@ -126,7 +126,7 @@ env: []
 
 # image to deploy
 image:
-  repository: us-central1-docker.pkg.dev/lavanet-public/images/lava-provider
+  repository: ghcr.io/lavanet/lava-helm-charts/lava-provider
   pullPolicy: Always
   tag: latest
 

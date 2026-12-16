@@ -10,8 +10,9 @@ Running a lava provider on Kubernetes is a 2 step process.
 #### Helm Command
 
 ```bash
+git clone https://github.com/lavanet/lava-helm-charts.git
 helm install myprovider \
-    oci://us-central1-docker.pkg.dev/lavanet-public/charts/lava-provider \
+    ./lava-helm-charts/charts/provider \
     --values myvalues.yaml
 ```
 
